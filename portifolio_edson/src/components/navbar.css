@@ -1,0 +1,25 @@
+.navbar{
+    width: 100vw;
+    height: 80px;
+    background-color: #6e6ed0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+}
+
+.nav ul li{
+    margin: 0px 10px;
+    padding: 0px 20px;
+    text-decoration: none;
+    display: inline;
+}
+.nav a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.Logo img{
+    width: 100px;
+}

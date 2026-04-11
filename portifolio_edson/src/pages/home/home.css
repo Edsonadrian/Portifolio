@@ -1,0 +1,12 @@
+.main{
+  height: 100%;
+  border: 1px solid black;
+}
+
+
+.foto{
+  border: 2.4px solid black;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+}
