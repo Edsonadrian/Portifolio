@@ -7,8 +7,7 @@ function Home() {
   return (
     <>
   <Navbar />
-
-  <div className="main">
+  
     <section className="home">
       <h1>Bem-vindo</h1>
       <p>Eu sou Edson Adrian P. Soto</p>
@@ -17,7 +16,12 @@ function Home() {
         <img src="#" alt="" />
       </div>
     </section>
-  </div>
+
+    <section className="Sobre">
+      <h2>Sobre mim</h2>
+      <p>Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Com experiência em diversas tecnologias, estou sempre buscando aprender e aprimorar minhas habilidades para entregar o melhor resultado possível.</p>
+    </section>
+ 
     </>
   )
 }

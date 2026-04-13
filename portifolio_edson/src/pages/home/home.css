@@ -1,6 +1,11 @@
-.main{
-  height: 100%;
-  border: 1px solid black;
+.home{
+  width: 100%;
+  height: calc(100vh - 90px); 
+  background: #0a3a40;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
 }
 
 
