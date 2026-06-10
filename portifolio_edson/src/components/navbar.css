@@ -1,7 +1,7 @@
 .navbar{
     width: 100%;
     height: 80px;
-    background-color: #6e6ed0;
+    background-color: #84b9cbc6;
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -15,9 +15,9 @@
     display: inline;
 }
 .nav a{
-    color: #fff;
+    font-size: 2.1vh;
+    color: black;
     text-decoration: none;
-    font-size: 16px;
 }
 
 .Logo img{
